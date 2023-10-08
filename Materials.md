@@ -29,6 +29,6 @@ Various m3 bolts, heat set inserts, washers, and nuts
 
 
 # Parts to build PCBs
-Various 2.54 headers (male and female)
-7+ 2x5 2.54 headers (w/ connector part)
-2+ 2x5 2.54 ribbon cable w/ connectors
+Various 2.54 headers (male and female)  
+7+ 2x5 2.54 headers (w/ connector part)  
+2+ 2x5 2.54 ribbon cable w/ connectors  
