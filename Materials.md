@@ -21,6 +21,10 @@ Arduino Uno or equivalent
 3 x SPDT switches  
 NRF2401  
 
+## Parts to build PCBs
+Various 2.54 headers (male and female)  
+7+ 2x5 2.54 headers (w/ connector part)  
+2+ 2x5 2.54 ribbon cable w/ connectors  
 
 # Hardware
 Various m3 bolts, heat set inserts, washers, and nuts  
@@ -28,7 +32,3 @@ Various m3 bolts, heat set inserts, washers, and nuts
 4 x 608z bearings
 
 
-# Parts to build PCBs
-Various 2.54 headers (male and female)  
-7+ 2x5 2.54 headers (w/ connector part)  
-2+ 2x5 2.54 ribbon cable w/ connectors  
