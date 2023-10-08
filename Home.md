@@ -1,1 +1,1 @@
-Welcome to the TL-Quadruped wiki!
+Welcome to the SW-Quadruped wiki!
