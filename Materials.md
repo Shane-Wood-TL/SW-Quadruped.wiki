@@ -6,8 +6,8 @@ Esp32-S3
 Some form of high-wattage buck converter  
 Some form of lower-wattage buck converter  
 Some form of low-voltage cutoff board  
-Dewalt battery breakout  
-Dewalt battery (20V, 4aH)  
+DeWalt battery breakout  
+DeWalt battery (20V, 4aH)  
 BNO 055  
 NRF2401  
 control board PCB  
@@ -16,9 +16,11 @@ control board PCB
 
 ## Controller
 16x2 character display w/ I2C adapter  
-Arduino Uno or equivalent  
-2 x 2-axis joysticks  
-3 x SPDT switches  
+Arduino Mega or equivalent  
+2 x 3(or 2)-axis joysticks  
+5 x SPDT switches 
+2 x push buttons
+1 x 8x8 led matrix 
 NRF2401  
 
 ## Parts to build PCBs
