@@ -1,1 +1,1 @@
-![image](https://github.com/Shane-Wood-TL/SW-Quadruped/assets/15756211/6a8db5c0-77e5-4892-9c70-d2e516b3d5a5)
+![image](https://github.com/Shane-Wood-TL/SW-Quadruped/assets/15756211/8fbb0835-883a-4170-b846-ecda61385974)
