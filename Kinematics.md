@@ -1,1 +1,0 @@
-![test drawio](https://github.com/Shane-Wood-TL/SW-Quadruped/assets/15756211/c7489bd1-a4c8-4fe0-927d-9deedecf7ca7)
