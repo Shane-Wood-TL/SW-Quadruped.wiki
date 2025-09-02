@@ -7,7 +7,7 @@ Modified Generic Voltage Sensor (Resistor Divider type)<br>
 Low Voltage cutoff Module<br>
 300 W Buck Converter<br>
 12x CAN Servo<br>
-Dewalt Battery (2 Ah, any 20 V battery will work or even lower / higher (below 36 V))
+Dewalt Battery (2 Ah, any 20 V battery will work or even lower / higher (below 36 V)) <br>
 
 ## Controller
 Esp32-S3 (Devkit-C Variant) <br>
@@ -29,8 +29,8 @@ Carbon fiber tubes, 10mmx8mmx420mm (4) <br>
 
 M3 Rod ~120 mm (4) <br>
 M3 Ball joint linkage (8) <br>
-1KG ABS
-Dewalt battery breakout
+1KG ABS <br>
+Dewalt battery breakout <br>
 
 
 
