@@ -1,6 +1,6 @@
 # Electronics
 ## Robot
-Esp32-S3 (Devkit-C Variant)
+Esp32-S3 (Devkit-C Variant) <br>
 TJA1051 CAN Transceiver<br>
 ACS71240 3.3 V Version<br>
 Modified Generic Voltage Sensor (Resistor Divider type)<br>
