@@ -1,36 +1,36 @@
 # Electronics
 ## Robot
-Esp32-S3  
-2 x PCA9685  
-12 x DS3218 (or MG996r)  
-Some form of high-wattage buck converter  
-Some form of lower-wattage buck converter  
-Some form of low-voltage cutoff board  
-DeWalt battery breakout  
-DeWalt battery (20V, 4aH)  
-BNO 055  
-NRF2401  
-control board PCB  
-2 x servo driver PCBs  
+Esp32-S3 (Devkit-C Variant)
+TJA1051 CAN Transceiver<br>
+ACS71240 3.3 V Version<br>
+Modified Generic Voltage Sensor (Resistor Divider type)<br>
+Low Voltage cutoff Module<br>
+300 W Buck Converter<br>
+12x CAN Servo<br>
 
 
 ## Controller
-16x2 character display w/ I2C adapter  
-Arduino Mega or equivalent  
-2 x 3(or 2)-axis joysticks  
-5 x SPDT switches 
-2 x push buttons
-1 x 8x8 led matrix 
-NRF2401  
+Esp32-S3 (Devkit-C Variant) <br>
+3 x SPI SSD1306 128 x 64   <br>
+2 x 3(or 2)-axis joysticks <br>  
+5 x SPDT switches<br>
+2 x keyboard switches <br>
 
-## Parts to build PCBs
-Various 2.54 headers (male and female)  
-7+ 2x5 2.54 headers (w/ connector part)  
-2+ 2x5 2.54 ribbon cable w/ connectors  
+
 
 # Hardware
-Various m3 bolts, heat set inserts, washers, and nuts  
-4 x 10mmx8mmx420mm carbon fiber tubes  
-4 x 608z bearings
+Various m3 bolts, heat set inserts, washers, and nuts  <br>
+Carbon fiber tubes, 10mmx8mmx420mm (4) <br>
+608z bearings (16) <br>
+- 4 Upper Leg Support
+- 4 Hip Support
+- 8 Lower Legs
+
+
+M3 Rod ~120 mm (4) <br>
+M3 Ball joint linkage (8) <br>
+1KG ABS
+
+
 
 
